@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>ELAMMARi — الباقات والأسعار</title>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;800&family=Cormorant+Garamond:wght@600;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#14100b;--card:#1d1710;--hot:#2c2f3a;--gold:#e3c071;--gold2:#a8843c;--tx:#f3ead7;--mu:#9a8f7a;--ln:rgba(227,192,113,.2);box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:radial-gradient(circle at 50% 0,#2a2013,var(--bg) 55%);color:var(--tx);font-family:Cairo,Tahoma,sans-serif;min-height:100vh}
+.w{max-width:960px;margin:auto;padding:24px 14px 60px}
+.brand{text-align:center;letter-spacing:.45em;color:var(--gold);font:700 14px 'Cormorant Garamond',serif}
+h1{text-align:center;margin:6px 0;font-size:clamp(26px,6vw,40px);color:var(--gold);font-weight:800}
+.pill{display:block;width:fit-content;margin:10px auto;border:1px solid var(--ln);border-radius:99px;padding:6px 18px;font-size:14px;color:var(--gold);background:#0003}
+.tabs{display:flex;gap:8px;overflow-x:auto;padding:14px 2px;position:sticky;top:env(safe-area-inset-top,0px);background:linear-gradient(var(--bg) 80%,transparent);z-index:5}
+.tabs button{flex:none;font:600 15px Cairo;color:var(--tx);background:var(--card);border:1px solid var(--ln);border-radius:99px;padding:8px 18px;cursor:pointer}
+.tabs button.on{background:linear-gradient(135deg,var(--gold),var(--gold2));color:#1a1307;border-color:transparent}
+.sc{overflow-x:auto;border:1px solid var(--ln);border-radius:18px;background:var(--card)}
+table{border-collapse:separate;border-spacing:0;width:100%;min-width:560px}
+th,td{padding:11px 10px;text-align:center;border-bottom:1px solid var(--ln);font-size:14px}
+td:first-child,th:first-child{text-align:right;width:36%;font-weight:600}
+th{vertical-align:bottom;padding-top:20px}
+th .nm{font:700 24px 'Cormorant Garamond',serif;color:var(--gold);letter-spacing:.06em}
+th .ar{font-size:12px;color:var(--mu)}
+th .pr{font-size:26px;font-weight:800;color:var(--gold);margin-top:6px}
+th .pr small{font-size:12px;color:var(--mu);margin-inline-start:4px}
+th .sb{font-size:11px;color:var(--mu);font-weight:400}
+.hot{background:var(--hot)}th.hot{border-top:3px solid var(--gold);position:relative}
+.badge{position:absolute;top:0;left:0;right:0;background:linear-gradient(135deg,var(--gold),var(--gold2));color:#1a1307;font-size:12px;font-weight:800;padding:2px}
+th.hot{padding-top:30px}
+.y{display:inline-block;width:22px;height:22px;border-radius:50%;background:linear-gradient(135deg,#f1d68c,var(--gold2));color:#1a1307;font-weight:800;line-height:22px;font-size:13px}
+.n{color:var(--mu)}
+tr.wr td{font-weight:800;border-bottom:0}
+.royal{margin-top:18px;border:2px solid var(--gold2);border-radius:20px;padding:22px 18px;text-align:center;background:linear-gradient(160deg,#241b0e,#17110a);box-shadow:0 0 30px #e3c07122}
+.royal .cr{font-size:34px}.royal .nm{font:700 40px 'Cormorant Garamond',serif;color:var(--gold)}
+.royal .pr{font-size:32px;font-weight:800;color:var(--gold)}
+.royal ul{list-style:none;padding:0;margin:14px 0 0;display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:0 24px;text-align:right}
+.royal li{padding:8px 0;border-bottom:1px solid var(--ln);font-size:14px}
+.royal li:before{content:"✓";color:#1a1307;background:var(--gold);border-radius:50%;display:inline-block;width:20px;height:20px;line-height:20px;text-align:center;font-size:12px;margin-inline-end:8px;font-weight:800}
+.note{margin:14px 0 0;padding:12px 16px;border:1px solid var(--ln);border-radius:14px;color:var(--mu);font-size:13px;text-align:center}
+.note b{color:var(--gold)}
+.ad{border:1px solid var(--ln);border-radius:18px;background:var(--card);margin-bottom:14px;overflow:hidden}
+.ad h3{margin:0;padding:10px;text-align:center;color:var(--gold);font-size:17px;border-bottom:1px solid var(--ln)}
+.ad div{display:flex;justify-content:space-between;align-items:baseline;gap:10px;padding:10px 18px;border-bottom:1px solid var(--ln);font-size:15px}
+.ad div:last-child{border:0}.ad span small{display:block;color:var(--mu);font-size:11px}
+.ad b{color:var(--gold);font-size:18px;white-space:nowrap}.ad b small{color:var(--mu);font-size:11px;font-weight:400}
+.feats{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin:26px 0 14px}
+.feats span{border:1px solid var(--ln);border-radius:99px;padding:8px 16px;font-size:13px;background:#0003}
+.feats small{display:block;color:var(--mu);font-size:11px}
+.home{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:14px;margin-top:18px}.cat{cursor:pointer;text-align:center;padding:28px 16px;border:1px solid var(--ln);border-radius:20px;background:linear-gradient(160deg,#241b0e,var(--card));color:var(--tx);font-family:Cairo;transition:.2s}.cat:hover{border-color:var(--gold);transform:translateY(-3px);box-shadow:0 0 24px #e3c07122}.cat i{display:block;font-style:normal;font-size:40px}.cat b{display:block;margin:8px 0 4px;font-size:20px;color:var(--gold)}.cat small{color:var(--mu);font-size:13px}.back{font:600 14px Cairo;color:var(--gold);background:none;border:1px solid var(--ln);border-radius:99px;padding:6px 16px;margin-bottom:12px;cursor:pointer}.cta{display:block;width:fit-content;margin:18px auto 8px;padding:14px 32px;border-radius:99px;background:linear-gradient(135deg,var(--gold),var(--gold2));color:#1a1307;font-weight:800;font-size:18px;text-decoration:none}
+.ft{text-align:center;color:var(--mu);font-size:12px}
+</style></head><body><div class="w">
+<div class="brand">ELAMMARi</div>
+<h1 id="h">الباقات والأسعار</h1>
+<span class="pill">✦ جميع الباقات غير شاملة القماش ✦</span>
+<div class="tabs" id="tabs"></div>
+<div id="c"></div>
+<div class="feats"><span>✦ معاينة مجانية عند التعاقد</span><span>✦ بورتفوليو كامل بإختياراتك<small>أقرب شكل للتنفيذ، يجهزه مهندس قبل ما نبدأ</small></span></div>
+<p class="ft">متوسط السعر • السعر النهائي يتحدد بعد صورة أوضتك</p>
+<a class="cta" href="https://wa.me/201287086020" target="_blank" rel="noopener">ابعتي صورة أوضتك واتساب 01287086020</a>
+<p class="ft">سان ستيفانو، إسكندرية • ELAMMARi</p>
+</div>
+<script>
+const E=["Essential","الأساسية"],S=["Signature","المميزة"],P=["Premium","الفاخرة"];
+const std=(a,b,c)=>[{n:E[0],a:E[1],p:a,w:2},{n:S[0],a:S[1],p:b,w:3,hot:1},{n:P[0],a:P[1],p:c,w:5}];
+const D={
+liv:{t:"باقات الأنتريه والصالون",pk:[{n:"الباقة الأولى",p:25000,w:2},{n:"الباقة الثانية",p:30000,w:3},{n:"الباقة الثالثة",p:40000,w:5}],
+rows:[["تجديد الكنب والكراسي","111"],["زيادة كثافة السفنج","001"],["تغيير السفنج بالكامل","011"],["شد استك","111"],["تغيير استك","011"],["دهان وتغيير اللون بالكامل","111"],["صيانة الخشب","011"],["شامل النقل","011"],["التطليع والتنزيل","001"],["تعديل التصميم بالكامل","001"],["إخفاء النقوش","001"]]},
+kid:{t:"باقات غرف الأطفال",pk:std(25000,35000,45000),sub:{1:"نفس التصميم، من غير نقوش أو زخارف، بلون مختلف"},
+rows:[["دهان دوكو فاخر","111"],["تجديد سرير","111"],["تجديد كرسي المكتب","111"],["تغيير المقابض","111"],["صيانة الخشب","111"],["فك كامل للغرفة","011"],["مفصلات مستوردة","011"],["مرآية بإضاءة ليد","111"],["الفك والتركيب","111"],["شامل النقل والتركيب","011"],["إعادة تصميم شكل الغرفة","001"],["تقسيمة الدولاب جديدة","001"],["تعديل الحليات","001"],["مجرى الدرج","011"],["تحويل تصميم كرسي المكتب","001"],["ميكانيزم تخزين للسرير","001"]],
+note:"تكلفة تحويل السرير الدور لسريرين (8,500 للسرير) تنطبق فقط لو الأوضة فيها سرير دور والعميل عايز يحوله لسريرين، وبتتحسب من كارت الإضافات."},
+din:{t:"باقات غرفة السفرة",pk:std(30000,45000,55000),
+rows:[["دهان وتغيير اللون بالكامل","111"],["تغيير الإكسسوارات بالكامل","111"],["تنجيد كراسي السفرة","111"],["تغيير ٦ كراسي بالكامل لجديد","000"],["إخفاء النقوش","011"],["تعديل التصميم بالكامل","001"],["إضاءة ليد كاملة للغرفة","000"],["مرآية تاتش ليد ذكي","001"],["قشرة الأرو الطبيعي","001"],["تنسيق ديكور السفرة بالكامل","001"],["شامل النقل والتركيب","011"]],
+note:"<b>ولعملائنا المميزين، عندنا باقة رابعة حصرية. اسألينا عنها.</b>",
+royal:{p:65000,w:7,i:["دهان وتغيير اللون بالكامل","تغيير الإكسسوارات بالكامل","تغيير ٦ كراسي بالكامل لجديد","تغيير مجرى الأدراج بالكامل","إخفاء النقوش","تعديل التصميم بالكامل","إضاءة ليد كاملة للغرفة","مرآية تاتش ليد ذكي","قشرة الأرو الطبيعي","تنسيق ديكور السفرة بالكامل","شامل النقل والتركيب"]}},
+bed:{t:"باقات غرفة النوم",pk:std(30000,45000,65000),
+rows:[["دهان دوكو فاخر","111"],["تجديد سرير","111"],["تجديد كرسي التسريحة","111"],["تغيير المقابض","111"],["صيانة الخشب","111"],["فك كامل للغرفة","011"],["مفصلات مستوردة","011"],["مرآية بإضاءة ليد","111"],["الفك والتركيب","111"],["شامل النقل والتركيب","011"],["إعادة تصميم شكل الغرفة","001"],["تقسيمة الدولاب جديدة","001"],["تعديل الحليات","001"],["مجرى الدرج","011"],["وحدة شنط للتسريحة","001"],["تحويل تصميم كرسي التسريحة","001"],["ميكانيزم تخزين للسرير","011"],["ضلفتا زجاج دريسنج","001"]],
+note:"<b>ولعملائنا المميزين، عندنا باقة رابعة حصرية. اسألينا عنها.</b>",
+royal:{p:85000,w:7,i:["دهانات أكريليك فاخرة","دهان حوائط الغرفة بالكامل","تنجيد سرير","تنجيد كراسي التسريحة","تغيير المقابض","قشرة طبيعي فاخرة (قشر أرو)","صيانة الخشب","فك كامل للغرفة","مفصلات مستوردة","شامل زجاج فاميه","مرآية بإضاءة ليد","ليد بروفايل","شامل النقل والتركيب","إعادة تصميم شكل الغرفة","تقسيمة الدولاب جديدة","تعديل الحليات","مجرى سوفت كلوز","وحدة شنط للتسريحة","تحويل تصميم كرسي التسريحة","ميكانيزم تخزين للسرير","ضلفتا زجاج دريسنج","تنسيق ديكور الغرفة بالكامل"]}}
+};
+const AD=[["النقل",[["شرق الإسكندرية",700,"للرحلة"],["غرب الإسكندرية",1000,"للرحلة"],["القاهرة والجيزة",1500,"للرحلة"],["باقي المحافظات (خارج القاهرة والجيزة)",2000,"للرحلة"]]],
+["الونش",[["الونش في الإسكندرية",2000,"للرحلة"],["الونش في القاهرة",2500,"للرحلة"]]],
+["المشال",[["التنزيل",600,"للغرفة الواحدة"],["التطليع",600,"للغرفة الواحدة"]]],
+["إضافات",[["كرسي سفرة جديد",3900,"للقطعة"],["إضافة LED بروفايل",3500,"للغرفة"],["ميكانيزم تخزين السرير",3800,"للقطعة"],["الشيزلونج",8500,"للقطعة"],["السحارة",8500,"للقطعة"],["مرآة 70×170 سم",4500,"للقطعة"],["تحويل السرير الدور لسريرين منفصلين",8500,"للسرير"],["تحويل الدولاب المفصلي لجرار",8500,"للدولاب"]]],
+["بالمتر",[["القماش",300,"للمتر"],["الدريسنج","6500","للمتر","ضلفتين زجاج بإطار ألومنيوم"],["زجاج ليزر أبيض",1300,"للمتر"],["زجاج ليزر فوميه",1500,"للمتر","زجاج مسطح أعلى الكومود والتسريحة"]]]];
+const f=n=>Number(n).toLocaleString("en-US"),tabs=document.getElementById("tabs"),c=document.getElementById("c");
+const names={liv:"الأنتريه والصالون",kid:"غرف الأطفال",din:"السفرة",bed:"النوم",add:"قايمة الإضافات"};
+function show(k){render(k);c.insertAdjacentHTML("afterbegin",'<button class="back" onclick="location.hash=\'home\'">→ رجوع للأقسام</button>');tabs.style.display="flex";window.scrollTo(0,0)}
+function home(){tabs.style.display="none";document.getElementById("h").textContent="اختاري القسم";const ic={liv:"🛋️",kid:"🧸",din:"🍽️",bed:"🛏️",add:"➕"};c.innerHTML='<div class="home">'+Object.keys(names).map(k=>`<button class="cat" onclick="location.hash='${k}'"><b>${names[k]}</b><small>${k=="add"?"كل إضافة بسعرها":"تبدأ من "+f(D[k].pk[0].p)+" EGP"}</small></button>`).join("")+'</div>'}
+function route(){const k=location.hash.slice(1);names[k]?show(k):home()}
+function render(k){
+tabs.querySelectorAll("button").forEach(b=>b.classList.toggle("on",b.dataset.k==k));
+document.getElementById("h").textContent=k=="add"?"قايمة الإضافات":D[k].t;
+if(k=="add"){c.innerHTML='<p class="note" style="margin:0 0 14px">كل إضافة بسعرها، وكل الأسعار بالجنيه المصري • القماش بيتحسب إضافة، ومش ضمن أي باقة</p>'+AD.map(([t,r])=>`<div class="ad"><h3>${t}</h3>${r.map(x=>`<div><span>${x[0]}${x[3]?`<small>${x[3]}</small>`:""}</span><b>${f(x[1])} <small>${x[2]}</small></b></div>`).join("")}</div>`).join("");return}
+const d=D[k],h=d.pk.map((p,i)=>`<th class="${p.hot?"hot":""}">${p.hot?'<div class="badge">الأكثر طلبًا</div>':""}<div class="${p.a?"nm":""}" style="${p.a?"":"font-weight:800;color:var(--gold)"}">${p.n}</div>${p.a?`<div class="ar">${p.a}</div>`:""}<div class="pr">${f(p.p)}<small>EGP</small></div>${d.sub&&d.sub[i]?`<div class="sb">${d.sub[i]}</div>`:""}</th>`).join("");
+const body=d.rows.map(r=>`<tr><td>${r[0]}</td>${[...r[1]].map((v,i)=>`<td class="${d.pk[i].hot?"hot":""}">${v=="1"?'<span class="y">✓</span>':'<span class="n">—</span>'}</td>`).join("")}</tr>`).join("");
+const w=`<tr class="wr"><td>الضمان</td>${d.pk.map(p=>`<td class="${p.hot?"hot":""}">${p.w} سنين</td>`).join("")}</tr>`;
+let o=`<div class="sc"><table><thead><tr><th></th>${h}</tr></thead><tbody>${body}${w}</tbody></table></div>`;
+if(d.note)o+=`<div class="note">${d.note}</div>`;
+if(d.royal)o+=`<div class="royal"><div class="cr">👑</div><div class="ar" style="color:var(--mu);font-size:13px">الباقة الرابعة، قمة الفخامة</div><div class="nm">Royal</div><div>رويال</div><div class="pr">${f(d.royal.p)} <small style="font-size:13px;color:var(--mu)">EGP</small></div><ul>${d.royal.i.map(x=>`<li>${x}</li>`).join("")}</ul><p style="font-weight:800;margin:14px 0 0">الضمان: ${d.royal.w} سنين</p></div><div class="note"><b>مش هتسألينا الشغل وصل لفين.</b><br>هتفتحي صفحة أوضتك وتشوفي بنفسك، صورة صورة، من أول الفك لحد التسليم.</div>`;
+c.innerHTML=o}
+tabs.innerHTML=Object.keys(names).map(k=>`<button data-k="${k}">${names[k]}</button>`).join("");
+tabs.onclick=e=>{const k=e.target.dataset.k;if(k)location.hash=k};
+window.onhashchange=route;route();
+</script></body></html>
